@@ -1,0 +1,26 @@
+stages:
+  - build
+  - publish
+
+build:
+  image: python:3.12
+  stage: build
+  script:
+    - python -m pip install --upgrade build twine
+    - python -m build
+    - python -m twine check dist/*
+  artifacts:
+    paths:
+      - dist/
+
+publish_pypi:
+  image: python:3.12
+  stage: publish
+  when: manual
+  rules:
+    - if: '$TWINE_PASSWORD'
+  needs:
+    - build
+  script:
+    - python -m pip install --upgrade twine
+    - python -m twine upload --username __token__ --password "$TWINE_PASSWORD" dist/*

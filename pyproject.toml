@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sondrix"
+version = "0.1.1"
+description = "Vibrating-wire sonde post-processing for merged flight data"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "LicenseRef-Proprietary"
+license-files = ["LICENSE"]
+authors = [{name = "Hira Barton"}, {name = "Noir Stack LLC", email = "info@noirstack.com"}]
+maintainers = [{name = "Hira Barton"}, {name = "Noir Stack LLC", email = "info@noirstack.com"}]
+keywords = [
+  "noirstack", "sondrix", "sonde", "vibrating-wire", "weather-balloon",
+  "water-content", "slwc", "data-processing", "atmospheric-science",
+]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+  "Topic :: Scientific/Engineering :: Atmospheric Science",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["build>=1.0", "twine>=5.0", "pytest>=8.0"]
+
+[project.scripts]
+sondrix = "sondrix.cli:main"
+
+[project.urls]
+Homepage = "https://noirstack.com"
+Repository = "https://github.com/noirstackllc/sondrix"
+GitLab = "https://git.noirstack.com/noirstackllc/sondrix"
+Issues = "https://github.com/noirstackllc/sondrix/issues"
+Changelog = "https://github.com/noirstackllc/sondrix/blob/main/CHANGELOG.md"
+License = "https://github.com/noirstackllc/sondrix/blob/main/LICENSE"
+Notice = "https://github.com/noirstackllc/sondrix/blob/main/NOTICE"
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+sondrix = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

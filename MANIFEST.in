@@ -1,0 +1,7 @@
+include README.md
+include CHANGELOG.md
+include LICENSE
+include NOTICE
+include pyproject.toml
+recursive-include tests *.py
+recursive-include src *.py

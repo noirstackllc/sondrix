@@ -1,0 +1,10 @@
+"""Sondrix package metadata."""
+
+__title__ = "sondrix"
+__version__ = "0.1.1"
+__description__ = "Vibrating-wire sonde post-processing for merged flight data"
+__author__ = "Hira Barton and Noir Stack LLC"
+__email__ = "info@noirstack.com"
+__url__ = "https://noirstack.com"
+__repository__ = "https://github.com/noirstackllc/sondrix"
+__license__ = "Proprietary"
