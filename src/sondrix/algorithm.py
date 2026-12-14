@@ -6,7 +6,7 @@ from typing import Iterable, Iterator
 
 from .models import DerivedRow, FlightRow, SondeParameters, time_to_seconds
 
-ALGORITHM_VERSION = "sondrix-0.1.2"
+ALGORITHM_VERSION = "sondrix-0.1.3"
 BUFFER_SIZE = 11
 MIDDLE = 5
 
