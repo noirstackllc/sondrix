@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.2] - 2026-12-13
+
+### Changed
+
+- Pointed the PyPI GitLab project link at the public mirror.
+- Verified the remaining GitHub project links resolve publicly.
+
 ## [0.1.1] - 2026-12-13
 
 ### Changed

@@ -14,7 +14,7 @@ and buffering plus a clean API/CLI for integration.
 > instrument calibration before flight analysis.
 
 **Repositories:** [GitHub](https://github.com/noirstackllc/sondrix) ·
-[GitLab](https://git.noirstack.com/noirstackllc/sondrix)
+[GitLab](https://git.noirstack.com/noirstack-public/sondrix)
 
 ## Install
 

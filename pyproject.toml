@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "sondrix"
-version = "0.1.1"
+version = "0.1.2"
 description = "Vibrating-wire sonde post-processing for merged flight data"
 readme = "README.md"
 requires-python = ">=3.9"
@@ -32,7 +32,7 @@ sondrix = "sondrix.cli:main"
 [project.urls]
 Homepage = "https://noirstack.com"
 Repository = "https://github.com/noirstackllc/sondrix"
-GitLab = "https://git.noirstack.com/noirstackllc/sondrix"
+GitLab = "https://git.noirstack.com/noirstack-public/sondrix"
 Issues = "https://github.com/noirstackllc/sondrix/issues"
 Changelog = "https://github.com/noirstackllc/sondrix/blob/main/CHANGELOG.md"
 License = "https://github.com/noirstackllc/sondrix/blob/main/LICENSE"
